@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./banner-light.png">
-  <img alt="Fluxuator - 1.21 GW of curiosity" src="./banner-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="./banner-light.webp">
+  <img alt="Fluxuator - 1.21 GW of curiosity" src="./banner-light.webp">
 </picture>
 
 ## Hey, I'm Andrii.
